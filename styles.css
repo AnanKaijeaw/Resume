@@ -155,6 +155,13 @@ h2{
 
 .list_descrip li{
     padding: 15px 40px 15px 20px;
+    font-weight: normal ; 
+}
+
+.list_descrip span{
+    font-weight: bold ; 
+    font-style: italic ;
+    text-decoration: underline;
 }
 
 .project_info{ 
